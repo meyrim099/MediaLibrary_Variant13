@@ -1,5 +1,7 @@
-// 13-нұсқа: MediaItem.durationSeconds (long орнына JavaScript Number)
-// және format өрісі. PlaylistService функциялары төменде көрсетілген.
+// 13-нұсқа: MediaItem моделінде durationSeconds (JavaScript Number)
+// және format өрістері қолданылады.
+// Медиа ұзақтығы секундпен сақталады.
+// PlaylistService функциялары төменде көрсетілген.
 const mediaItems = [
   { id: 1, title: "Көктемгі әуен", durationSeconds: 210, format: "mp3", type: "AUDIO", token: "demo-audio-token" },
   { id: 2, title: "Қазақстан табиғаты", durationSeconds: 360, format: "mp4", type: "VIDEO", token: "demo-video-token" },
