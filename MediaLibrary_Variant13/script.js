@@ -97,7 +97,7 @@ document.getElementById("playBtn").addEventListener("click", () => {
     return;
   }
   const item = playlist[0];
-  const quality = "720p";
+  const quality = document.getElementById("quality").value;
   document.getElementById("nowPlaying").textContent = `▶ ${item.title}`;
   document.getElementById("playInfo").textContent = `${typeNames[item.type]} · ${formatDuration(item.durationSeconds)} · ${item.format}`;
   statusEl.textContent = `Демо playback URL: ${getPlaybackUrl(item, quality)}`;
