@@ -35,12 +35,23 @@ function renderLibrary() {
   `).join("");
 }
 
-// PlaylistService: элемент қосу.
+// PlaylistService: элемент қосу
 function addToPlaylist(id) {
   const item = mediaItems.find(media => media.id === id);
-  if (!item) return;
+
+  if (!item) {
+    statusEl.textContent = "Медиа элементі табылмады!";
+    return;
+  }
+
+  if (playlist.some(media => media.id === id)) {
+    statusEl.textContent = "Бұл элемент тізімде бар!";
+    return;
+  }
+
   playlist.push(item);
   renderPlaylist();
+
   statusEl.textContent = `«${item.title}» ойнату тізіміне қосылды.`;
 }
 
