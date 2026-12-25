@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+:root { --ink:#18352d; --green:#28745a; --mint:#e8f5ee; --line:#d6e5dc; }
+body { margin:0; font-family:Arial, sans-serif; background:#f5f8f6; color:var(--ink); }
+header { background:var(--green); color:white; padding:24px max(5vw,20px); }
+header p { margin:8px 0 0; opacity:.88; }
+.brand { font-size:25px; font-weight:700; }
+main { max-width:1050px; margin:28px auto; padding:0 18px; display:grid; gap:22px; }
+.panel { background:white; border:1px solid var(--line); border-radius:16px; padding:24px; box-shadow:0 5px 18px #193b2b0b; }
+h1,h2 { margin-top:0; }
+.muted { color:#668076; line-height:1.5; }
+.filters { display:flex; gap:12px; align-items:center; margin:20px 0; }
+select,button { border:1px solid var(--line); border-radius:9px; padding:10px 13px; background:white; color:var(--ink); }
+button { background:var(--green); color:white; border:0; cursor:pointer; }
+button:hover { filter:brightness(.94); }
+button.secondary { background:var(--mint); color:var(--green); }
+.media-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+.media-card { border:1px solid var(--line); border-radius:12px; padding:16px; background:#fbfdfb; }
+.media-card h3 { margin:7px 0; }
+.tag { display:inline-block; background:var(--mint); color:var(--green); padding:4px 8px; border-radius:20px; font-size:12px; }
+.playlist { padding-left:25px; }
+.playlist li { margin:10px 0; padding:12px; border:1px solid var(--line); border-radius:10px; display:flex; justify-content:space-between; gap:12px; align-items:center; }
+.item-actions { display:flex; flex-wrap:wrap; gap:6px; }
+.player { background:var(--mint); border-radius:12px; padding:16px; display:flex; justify-content:space-between; gap:18px; align-items:center; margin-top:20px; }
+.player-controls { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+#status { min-height:20px; color:var(--green); font-weight:600; }
+footer { text-align:center; color:#668076; padding:20px; }
+@media(max-width:600px) { .player { align-items:flex-start; flex-direction:column; } .playlist li { align-items:flex-start; flex-direction:column; } }

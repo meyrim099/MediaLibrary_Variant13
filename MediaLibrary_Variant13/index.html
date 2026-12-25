@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Медиа кітапхана — 13-нұсқа</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">♫ Media Library</div>
+    <p>13-нұсқа · Медиа кітапхана — ойнату тізімі</p>
+  </header>
+  <main>
+    <section class="panel">
+      <h1>Медиа кітапхана</h1>
+      <p class="muted">Аудио, видео және подкасттарды басқару. Элементтерді ойнату тізіміне қосып, ретін өзгертіңіз.</p>
+      <div class="filters">
+        <label for="filter">Түрі бойынша сүзу</label>
+        <select id="filter">
+          <option value="ALL">Барлығы</option>
+          <option value="AUDIO">Аудио</option>
+          <option value="VIDEO">Видео</option>
+          <option value="PODCAST">Подкаст</option>
+        </select>
+      </div>
+      <div id="library" class="media-grid"></div>
+    </section>
+    <section class="panel">
+      <h2>Ойнату тізімі</h2>
+      <p class="muted">Қосу, жоғары/төмен жылжыту немесе тізімнен алып тастау.</p>
+      <ol id="playlist" class="playlist"></ol>
+      <div class="player">
+        <div>
+          <strong id="nowPlaying">Ойнатылатын элемент таңдалмаған</strong>
+          <p id="playInfo" class="muted">Элементті таңдап, «Ойнату» батырмасын басыңыз.</p>
+        </div>
+        <div class="player-controls">
+          <label for="quality">Сапа</label>
+          <select id="quality">
+            <option value="low">Төмен</option>
+            <option value="medium" selected>Орташа</option>
+            <option value="high">Жоғары</option>
+          </select>
+          <button id="playBtn">▶ Ойнату</button>
+        </div>
+      </div>
+      <p id="status" role="status"></p>
+    </section>
+  </main>
+  <footer>Оқу жобасы · HTML, CSS, JavaScript және Git</footer>
+  <script src="script.js"></script>
+</body>
+</html>
